@@ -8,3 +8,6 @@ Brewfile.lock.json
 # tmux: 仕事用などのローカルなセッション定義（.tmux.session.conf 以外）は管理しない
 .config/tmux/.tmux.*.conf
 !.config/tmux/.tmux.session.conf
+
+# zsh: マシン固有の設定（仕事用の設定を含むため管理しない。雛形は 99-local.zsh.example）
+.config/zsh/99-local.zsh

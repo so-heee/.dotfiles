@@ -40,7 +40,7 @@ brew bundle         # Brewfile の内容をインストール・更新
 | ディレクトリ | ツール | リンク先 / 備考 |
 |---|---|---|
 | `.claude/` | Claude Code | `CLAUDE.md` → `~/.claude/CLAUDE.md`、`settings.json` → `~/.claude/settings.json`（`scripts/claude.sh`）。settings.json の扱いは下記 |
-| `zsh/` | zsh | `.zshrc` / `.zshenv` → `~/`。番号順に読み込む分割設定（`00-env` → `10-options` → `20-completions` → `30-sheldon` → `40-tools` → `50-alias` → `60-functions` → `70-bindkeys` → `99-local`）。`99-local.zsh` はマシン固有の設定 |
+| `zsh/` | zsh | `.zshrc` / `.zshenv` → `~/`。番号順に読み込む分割設定（`00-env` → `10-options` → `20-completions` → `30-sheldon` → `40-tools` → `50-alias` → `60-functions` → `70-bindkeys` → `99-local`）。`99-local.zsh` はマシン固有の設定で gitignore（雛形は `99-local.zsh.example`） |
 | `sheldon/` | sheldon | zsh プラグイン管理。`plugins.toml` → `~/.config/sheldon` |
 | `bash/` | bash | `.bashrc` → `~/.bashrc` |
 | `git/` | Git | `.gitconfig` / `.gitignore_global` → `~/`。`.gitconfig.private` は個人用アカウントの設定 |
