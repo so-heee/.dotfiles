@@ -15,7 +15,7 @@ alias lt="eza -T -L 3 -a -I 'node_modules|.git|.cache' --color=always"
 alias cat='bat'
 
 # cdの後にlsを実行
-chpwd() { ll }
+# chpwd() { [[ -o interactive ]] && ll }
 
 # du/df
 alias du="du -h"
@@ -38,18 +38,10 @@ alias grep='grep --color=auto'
 alias wo='cd ~/Workspace'
 alias dot='cd ~/.dotfiles'
 alias doc='cd ~/Workspace/doc'
-
 alias ch='cheat -p personal'
-
 alias -g F='| fzf'
-
-alias lg='lazygit -ucd ~/.config/lazygit'
-
+alias lg='lazygit'
 alias silicon='silicon --from-clipboard -o silicon.png --theme gruvbox-dark'
-
-# tmux
-alias tmux='tmux -u'
-alias tm='tmux -u'
 
 # cursor
 alias cu='cursor'
@@ -58,6 +50,8 @@ alias cu='cursor'
 alias cl='claude'
 alias clc='claude --continue'
 alias clr='claude --resume'
+alias cls='claude --teammate-mode split-pane'
+alias cla='claude --enable-auto-mode'
 
 # codex
 alias co='codex'

@@ -30,7 +30,6 @@ setopt pushd_ignore_dups            # ディレクトリスタックに重複す
 setopt pushd_to_home                # 引数が指定されていない場合にホームディレクトリにプッシュ
 setopt multios                      # 複数の記述子に書き込み
 setopt extended_glob                # 拡張グロブ構文を使用
-setopt noclobber                    # リダイレクトで上書き禁止
 setopt mark_dirs                    # ファイル名の展開でディレクトリにマッチした場合 末尾に / を付加
 setopt list_types                   # 補完候補一覧でファイルの種別を識別マーク表示 (訳注:ls -F の記号)
 setopt globdots                     # 明確なドットの指定なしで.から始まるファイルをマッチ
