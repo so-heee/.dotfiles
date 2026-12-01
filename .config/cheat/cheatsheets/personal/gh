@@ -40,3 +40,13 @@ gh pr create                       # PullRequestの作成
 	-d 下書き
 	-w ブラウザで開く
 gh pr checkout <Request番号>       # PullRequestをチェックアウト
+gh pr view 123                     # PullRequestの確認
+gh pr merge 123 --merge            # 通常マージ
+gh pr merge 123 --squash           # Squashマージ
+
+============================================
+Workflow
+============================================
+gh workflow list                              # Workflowの一覧
+gh workflow run XXXX                          # 指定した番号のworkflowを実行
+gh workflow run "workflow name" --ref branch  # 指定した名前のworkflowを実行
