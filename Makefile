@@ -85,6 +85,11 @@ setup-tmux:
 setup-herdr:
 	@./scripts/herdr.sh
 
+## Setup T3 Code
+.PHONY: setup-t3code
+setup-t3code:
+	@./scripts/t3code.sh
+
 ## Setup Jetbrain
 .PHONY: setup-jetbrain
 setup-jetbrain:

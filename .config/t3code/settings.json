@@ -1,0 +1,6 @@
+{
+  "defaultRuntimeMode": "approval-required",
+  "providerDisplayNamesMigrated": true,
+  "idleCompaction": "onReturn",
+  "branchNamePrefix": "feature"
+}

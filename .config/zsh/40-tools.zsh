@@ -27,3 +27,6 @@ eval "$(gh completion -s zsh)"
 
 # mise
 eval "$(mise activate zsh)"
+
+# T3 Code（利用状況の送信を止める。アプリはログインシェルの環境変数を読み込む）
+export T3CODE_TELEMETRY_ENABLED=false

@@ -80,6 +80,7 @@ cask "stablyai/orca/orca"  # 公式 Homebrew の "orca" は別物（plotly）な
 cask "raycast"
 cask "sequel-ace"
 cask "slack"
+cask "t3-code"
 cask "visual-studio-code"
 cask "wezterm"
 

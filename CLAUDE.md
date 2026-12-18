@@ -21,7 +21,7 @@ brew bundle         # Brewfile の内容をインストール・更新
 ```
 
 `make all` に含まれるもの: brew-install, zsh, git, workspace, karabiner, kitty, hammerspoon, nvim, tmux, herdr, cheat, starship, eza, yazi
-個別に実行するもの: lazygit, asdf, broot, claude, wezterm, jetbrain, stylua, sheldon, bash
+個別に実行するもの: lazygit, asdf, broot, claude, wezterm, jetbrain, stylua, sheldon, bash, t3code
 
 ## ディレクトリ構成
 
@@ -50,6 +50,7 @@ brew bundle         # Brewfile の内容をインストール・更新
 | `wezterm/` | WezTerm（メインのターミナル） | `.wezterm.lua` → `~/.wezterm.lua` |
 | `tmux/` | tmux | `.tmux.conf` → `~/.config/tmux/tmux.conf`。`.tmux.session.conf` などはセッション定義 |
 | `herdr/` | herdr（エージェント用ターミナル多重化） | `config.toml` → `~/.config/herdr/config.toml`。`scripts/herdr.sh` で Claude / Codex 用の連携フック（`herdr integration install`）もインストールする |
+| `t3code/` | T3 Code（AI エージェント用 GUI） | `settings.json` → `~/.t3/userdata/settings.json`（`scripts/t3code.sh`）。初期値から変えた項目だけが書かれる。権限の既定（`defaultRuntimeMode`）は初期値が Full access なので `approval-required` にしている。利用状況の送信は `zsh/40-tools.zsh` の `T3CODE_TELEMETRY_ENABLED=false` で止める |
 | `orca/` | Orca（AI エージェント用 IDE） | 設定は SQLite に保存されるためリンクしない。`README.md` に GUI での設定手順をメモ |
 | `starship/` | Starship（プロンプト） | `starship.toml` → `~/.config/starship.toml` |
 | `eza/` | eza | `themes/<THEME>.yml` → `~/.config/eza/theme.yml`（テーマを選んでリンク） |
